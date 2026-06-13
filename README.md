@@ -1,5 +1,7 @@
 # Issue To Fix
 
+A Codex skill that turns bug reports, stack traces, and failing tests into reproduced, verified fixes.
+
 `issue-to-fix` is a Codex skill for turning vague bug reports, stack traces, failing tests, and broken user flows into verified fixes.
 
 It teaches a disciplined workflow:
