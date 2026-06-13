@@ -1,0 +1,4 @@
+interface:
+  display_name: "Issue To Fix"
+  short_description: "Turn bug reports into verified fixes"
+  default_prompt: "Use $issue-to-fix to reproduce the problem, isolate the root cause, implement a minimal fix, add regression coverage, and verify the result."
