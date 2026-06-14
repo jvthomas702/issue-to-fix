@@ -73,5 +73,6 @@ When reporting results, include:
 - the repro artifact you used
 - the root cause in one or two precise sentences
 - the minimal fix that was applied
+- a plain-language explanation of why that fix addresses the bug
 - what verification ran
 - any remaining risk, especially if reproduction or full testing was not possible
